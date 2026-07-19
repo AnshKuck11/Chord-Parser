@@ -1,0 +1,7 @@
+tempo: 100 
+octave: 4
+
+
+#Adding another number to the end, individually changes the octave of that specific chord/note. The 3 changes it to a 3 so now it'll play A3 + A4
+
+AA 1 2
